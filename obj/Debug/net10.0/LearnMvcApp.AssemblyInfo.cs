@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("LearnMvcApp")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+76bd9624b2b2119b00ab8ba4e9da27fbb48c32a6")]
 [assembly: System.Reflection.AssemblyProductAttribute("LearnMvcApp")]
 [assembly: System.Reflection.AssemblyTitleAttribute("LearnMvcApp")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
