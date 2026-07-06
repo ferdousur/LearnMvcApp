@@ -1,0 +1,19 @@
+@{
+    ViewData["Title"] = "Feedback";
+}
+
+<h2>Feedback দিন</h2>
+
+<form id="ajaxFeedbackForm">
+    @Html.AntiForgeryToken()
+    <input type="text" id="messageInput" placeholder="আপনার মতামত লিখুন" />
+    <button type="button" id="submitBtn">Submit (Axios দিয়ে)</button>
+</form>
+
+<p id="result"></p>
+
+@if (ViewBag.SubmittedMessage != null)
+{
+    <p>ধন্যবাদ! আপনার মতামত: @ViewBag.SubmittedMessage</p>
+}
+
