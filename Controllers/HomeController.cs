@@ -4,11 +4,14 @@ using LearnMvcApp.Models;
 using System.Security.Claims;
 using Microsoft.AspNetCore.Authentication.Cookies;
 using Microsoft.AspNetCore.Authentication;
+using Microsoft.AspNetCore.Authorization;
 
 namespace LearnMvcApp.Controllers;
 
+
 public class HomeController : Controller
 {
+
     public IActionResult Index()
     {
         return View();
@@ -71,7 +74,7 @@ public class HomeController : Controller
 
             var claimsIdentity = new ClaimsIdentity(claims, CookieAuthenticationDefaults.AuthenticationScheme);
 
-            await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme, 
+            await HttpContext.SignInAsync(CookieAuthenticationDefaults.AuthenticationScheme,
                 new ClaimsPrincipal(claimsIdentity));
 
             return RedirectToAction("Index");
